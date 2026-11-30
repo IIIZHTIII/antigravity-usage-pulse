@@ -1,0 +1,12 @@
+{
+  "name": "usage-pulse",
+  "displayName": "Usage Pulse 用量日历",
+  "version": "1.0.0",
+  "description": "极简 GitHub 风格月度格子热力图，实时可视化 Antigravity 每日 Token 消耗、缓存命中率、活跃连续打卡与模型分布。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开用量日历，看看我最近每天的 Token 消耗格子图",
+    "统计一下我今年总共消耗了多少 Tokens 以及缓存命中率",
+    "对比一下我各个模型的用量占比"
+  ]
+}

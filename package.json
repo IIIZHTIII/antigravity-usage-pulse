@@ -1,0 +1,42 @@
+{
+  "name": "antigravity-usage-pulse",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Minimalist GitHub-style monthly token usage heatmap MCP App plugin for Google Antigravity",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build:ui": "vite build",
+    "build:server": "esbuild server/index.ts --bundle --platform=node --target=node24 --format=esm --external:node:sqlite --outfile=dist/server/index.mjs",
+    "sync:bundle": "node scripts/sync-bundle.mjs",
+    "build": "npm run build:ui && npm run build:server && npm run sync:bundle",
+    "deploy": "node scripts/deploy.mjs",
+    "verify": "node scripts/verify.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.0.0",
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "lucide-react": "^0.511.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.2.0",
+    "vite-plugin-singlefile": "^2.2.0"
+  },
+  "license": "MIT",
+  "author": "IIIZHTIII",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/IIIZHTIII/usage-pulse.git"
+  },
+  "homepage": "https://github.com/IIIZHTIII/usage-pulse#readme",
+  "bugs": {
+    "url": "https://github.com/IIIZHTIII/usage-pulse/issues"
+  }
+}
