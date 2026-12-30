@@ -1,5 +1,8 @@
 # Usage Pulse
 
+> [!IMPORTANT]
+> **This repository has moved into the unified monorepo [`IIIZHTIII/antigravity-orbit`](https://github.com/IIIZHTIII/antigravity-orbit)** (hosting `memory-atlas`, `context-ring`, `usage-pulse`, `codex-bridge`, plus local ONNX & Codex shared-memory companions, with selective single-plugin install). This standalone repo is archived read-only to preserve existing links.
+
 > [简体中文 README](README.md) · Zero-dependency native plugin for **Google Antigravity** (prebuilt bundles + full TypeScript / React source)
 
 A minimalist GitHub-style monthly activity heatmap plugin for Google Antigravity. Incrementally indexes your local sessions via built-in SQLite to visualize daily token consumption, uncached net usage, output volume, cache hit rate, 24-hour rhythm, and model distribution.

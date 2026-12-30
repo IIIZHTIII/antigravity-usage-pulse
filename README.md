@@ -1,5 +1,8 @@
 # Usage Pulse · 用量日历
 
+> [!IMPORTANT]
+> **仓库已合并升级至统一套件 [`IIIZHTIII/antigravity-orbit`](https://github.com/IIIZHTIII/antigravity-orbit)**（含 `memory-atlas`、`context-ring`、`usage-pulse`、`codex-bridge` 及本地 ONNX / Codex 共库伴侣，支持单插件按需选装与全家桶安装）。本独立仓库已归档为只读留存历史版本，后续更新请前往新主库！
+
 > [English README](README.en.md) · 面向 **Google Antigravity** 的零依赖免编译原生插件（含完整 TypeScript / React 开源源码）
 
 极简 GitHub 风格月度格子热力图插件，增量扫描本机 Antigravity 对话记录，一眼看清每日 Token 总消耗、去缓存净用量、输出量、缓存命中率、24 小时活跃节律与各模型占比。
